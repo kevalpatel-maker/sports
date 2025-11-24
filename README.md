@@ -1,5 +1,8 @@
 # Maha Tournament Competition 2025
 
+A Python console app to manage a multi-sport tournament (Kabaddi, Cricket, Football). Supports team registration, viewing and updating details, match scheduling, and simulated gameplay. Uses simple data structures with auto-generated codes and resets each run. Ideal for learning Python logic.
+
+
 This project is a Python-based console application designed to manage a
 multi-sport tournament consisting of Kabaddi, Cricket, and
 Football.
